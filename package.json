@@ -1,0 +1,15 @@
+{
+  "name": "alfanar-umrah-calls",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Al Fanar Travel — Arabic RTL Umrah landing page, direct phone calls only (no form)",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs --preview",
+    "serve": "node build.mjs && npx --yes serve dist -l 3000"
+  }
+}
