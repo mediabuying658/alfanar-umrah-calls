@@ -28,7 +28,7 @@
   },
   "integrations": {
     "leadEndpoint": "/api/lead",
-    "gtmContainerId": "",
+    "gtmContainerId": "GTM-NRSKLQQV",
     "privacyPolicyApproved": false
   },
   "services": {
